@@ -14,8 +14,15 @@
           return /^Manija-.+\.zip$/.test(asset.name) && asset.browser_download_url;
         })[0];
         var version = String(release.tag_name).replace(/^v/, '');
+        // The version is in a span of its own, for the line under the hero's
+        // buttons to set apart; there it stands alone, with no full stop.
         document.querySelectorAll('[data-release-status]').forEach(function (el) {
-          el.textContent = 'Latest release: ' + version + '.';
+          var number = document.createElement('span');
+          number.className = 'version';
+          number.textContent = version;
+          el.textContent = 'Latest release: ';
+          el.appendChild(number);
+          if (!el.hasAttribute('data-release-line')) el.appendChild(document.createTextNode('.'));
         });
         if (!zip) return;
         document.querySelectorAll('a[data-download]').forEach(function (a) {

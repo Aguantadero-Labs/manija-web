@@ -17,10 +17,12 @@ Decisions with its reason.
 - **The website's download link is the release page, not the zip.** A few
   lines in `site/script.js` ask GitHub's API for the latest release and, when
   there is one, show its version and point the buttons at its
-  `Manija-<version>.zip`. That has never met a real release. Without
-  JavaScript, or past the API's limit of 60 requests an hour per address, the
-  buttons stay on the release page, which still works. The places to change by
-  hand are marked `<!-- TBD: download link -->` in `site/index.html`.
+  `Manija-<version>.zip`. It was seen doing so with 0.1.3-alpha on
+  2026-12-04. Without JavaScript, or past the API's limit of 60 requests an
+  hour per address, the buttons stay on the release page, which still works,
+  but the pages say "First release coming soon.", which is no longer true;
+  on the home page it has a line of its own under the buttons. The places
+  to change by hand are marked `<!-- TBD: download link -->` in `site/index.html`.
 - **Nothing in this repository makes the screenshots again**
   ([pictures.md](pictures.md) says how they are made). They are
   `site/img/*.png` and `site/img/demo.mp4`, used by both the app's README and
@@ -127,11 +129,16 @@ Decisions with its reason.
 - **The website counts its visits with Google Analytics**, through a Google
   Tag Manager container (`GTM-WB4VZ547`, in the head of `site/index.html`),
   so there is some measure of who comes once the app is public. What the
-  container does is set in Tag Manager, not here. It is the one thing the
-  page loads from anywhere else: the fonts are the system's and there is no
-  CDN. Its other request outside the page is the release lookup to GitHub's
-  API, and the page is whole without either. The footer says so. The app
-  itself has no analytics.
+  container does is set in Tag Manager, not here. The page's other requests
+  elsewhere are for its font and the release lookup to GitHub's API, and it
+  is whole without any of them. The footer says so about the counting. The
+  app itself has no analytics.
+- **The website's font is Inter, loaded from Google Fonts**, on every page,
+  the 404 one included, rather than served from `site/` or left to the
+  system. Google therefore gets each visitor's address, which no consent is
+  asked for either (below). Until it arrives, or where it is blocked, the
+  system's font shows. Code stays in the system's monospace. The link
+  preview's picture is still set in the system's font.
 - **The website tells search engines and link previews what it is**: a
   canonical address, `robots.txt` and a sitemap of its two pages, Open Graph
   and X tags, and schema.org data that calls the app free macOS software.
@@ -154,4 +161,5 @@ Decisions with its reason.
 - **The website asks no consent for its cookies.** Google Analytics sets
   them, and visitors from the European Union and the United Kingdom are
   owed a choice before it loads. There is no banner yet; adding one, or
-  moving to a counter that sets no cookies, closes this.
+  moving to a counter that sets no cookies, closes this. Serving Inter from
+  `site/` would keep visitors' addresses from Google Fonts.
