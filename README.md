@@ -23,7 +23,8 @@ Open `site/index.html` in a browser, or serve the folder:
 up, in both color schemes: nothing may scroll sideways.
 
 The site repeats some of what the app's docs say: the list of agents, what
-each gets, the install steps and the requirements. The app's
+each gets, the install steps and the requirements, and `site/llms.txt` sums
+them up once more. The app's
 [agent-support.md](https://github.com/Aguantadero-Labs/manija/blob/main/docs/agent-support.md)
 and [installing.md](https://github.com/Aguantadero-Labs/manija/blob/main/docs/installing.md)
 are the ones to trust.

@@ -1,0 +1,31 @@
+# Manija
+
+> Manija is a free, open-source (Apache 2.0) native macOS terminal and coding agent manager, for people who run many agents such as Claude Code and Codex at once. It shows which agent needs you, brings them all back after a restart and shows each account's plan usage.
+
+- Runs on macOS 14 or later, on Apple silicon or Intel. Terminals are libghostty surfaces.
+- Install with `brew install aguantadero-labs/tap/manija`, or download the zip from the [latest release](https://github.com/Aguantadero-Labs/manija/releases/latest). The app is not notarized by Apple; the installing page says what that means for each way of installing.
+- Recognizes Claude Code, Codex, Gemini CLI, OpenCode, Amp, Cursor Agent, Copilot CLI, Aider, Droid, Qwen Code, Goose, Crush and Pi, and shows each one's status. Mode, sub-agents, resume, plan usage and outputs are supported for only some of them; the agent support page has the table and says what is unverified.
+- No hooks or shims are installed into agents. There is no account, sign-in or telemetry in the app. It asks the internet for Claude plan usage and for new versions, and each can be switched off in Settings.
+- This website, unlike the app, counts its visits with Google Analytics.
+- *Manija* is Spanish for "handle".
+
+## Website
+
+- [Home](https://manija.sh/): overview, screenshots, supported agents and install steps
+- [Features](https://manija.sh/features.html): the tabs, resume, usage, search, windows, themes, safety, privacy and keyboard shortcuts
+
+## Documentation
+
+- [Features](https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/docs/features.md): everything the app does
+- [Installing](https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/docs/installing.md): the ways to install it, and how updates work
+- [Agent support](https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/docs/agent-support.md): what each agent gets
+- [Agent resume](https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/docs/agent-resume.md): how agents come back after a restart
+- [Building](https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/docs/building.md): building it from source
+- [Gaps and decisions](https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/docs/gaps.md): known limits and why things are as they are
+
+## Optional
+
+- [Source code](https://github.com/Aguantadero-Labs/manija)
+- [Changelog](https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/CHANGELOG.md)
+- [Releases feed](https://github.com/Aguantadero-Labs/manija/releases.atom): Atom
+- [License](https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/LICENSE): Apache 2.0; the name and logo aren't covered by it

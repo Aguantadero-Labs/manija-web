@@ -133,13 +133,20 @@ Decisions with its reason.
   API, and the page is whole without either. The footer says so. The app
   itself has no analytics.
 - **The website tells search engines and link previews what it is**: a
-  canonical address, `robots.txt` and a sitemap of its one page, Open Graph
+  canonical address, `robots.txt` and a sitemap of its two pages, Open Graph
   and X tags, and schema.org data that calls the app free macOS software.
   The data names no version, since the page learns it from GitHub's API only
   after it loads, and no ratings, since there are none. Google shows software
   as a rich result only with ratings, so Search Console will say the markup
   is missing `aggregateRating`; that is expected, and making ratings up is
   against Google's rules.
+- **Language models get `site/llms.txt`**, a short summary with links to
+  both pages and to the app's docs as raw Markdown, so there is no second
+  full copy of them to keep up. `robots.txt` turns no crawler away, the ones
+  that gather training data included: the app is public and wants to be
+  found. The releases feed the pages announce is GitHub's own. There is no
+  `security.txt`, whose required expiry date nothing would renew, and no web
+  app manifest, since the site is not something to install.
 - **Link previews get a picture of their own**, `site/img/social.png` at
   1200 by 630, rather than the hero screenshot. Previews are cut to about 1.9
   to 1, which took the hero's title bar off, and its transparent margin was
