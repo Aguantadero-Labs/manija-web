@@ -35,18 +35,8 @@ files are, in the app's
 
 ## Publishing
 
-A push to `main` that touches `site/` publishes it. Until the repository is on
-GitHub, these are left to do, once:
-
-1. Create `Aguantadero-Labs/manija-web` on GitHub and push `main` to it.
-2. In `Aguantadero-Labs/manija`, Settings > Pages: remove the custom domain
-   `manija.sh` (a domain belongs to one repository at a time), and unpublish
-   the site there.
-3. In `Aguantadero-Labs/manija-web`, Settings > Pages: set Source to "GitHub
-   Actions" and the custom domain to `manija.sh`, with HTTPS enforced. The DNS
-   records already point at GitHub Pages and do not change.
-4. Run the Pages workflow by hand once (Actions > Pages > Run workflow), and
-   check that https://manija.sh/ and https://manija.sh/img/hero-dark.png load.
-
-Between steps 2 and 4 manija.sh, and with it the app README's pictures, is
-down: do them together. Then delete the first gap in [docs/gaps.md](docs/gaps.md).
+A push to `main` that touches `site/` publishes it; Actions > Pages > Run
+workflow publishes it by hand. Only `site/` is served. The custom domain,
+`manija.sh`, and HTTPS are set in this repository's Settings > Pages, whose
+Source is "GitHub Actions"; the DNS records point at GitHub Pages. manija.sh
+has been served from here since 2026-12-04.

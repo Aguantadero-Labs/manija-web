@@ -10,12 +10,6 @@ Decisions with its reason.
 
 ## Gaps
 
-- **The repository is not on GitHub yet, and manija.sh is still served by
-  the app's repository.** The site moved here on 2026-12-04 with its history.
-  Until `Aguantadero-Labs/manija-web` exists and publishes, the address
-  serves the last deployment from `Aguantadero-Labs/manija`, whose Pages
-  workflow is gone: nothing can change the site in the meantime. The steps
-  are in the [README](../README.md#publishing).
 - **The site repeats what the app's docs say**, and the app's README loads
   its pictures from here. Both are recorded on the app's side, under
   Distribution in its gaps; [pictures.md](pictures.md) says what to change
