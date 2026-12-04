@@ -20,9 +20,10 @@ Decisions with its reason.
   `Manija-<version>.zip`. It was seen doing so with 0.1.3-alpha on
   2026-12-04. Without JavaScript, or past the API's limit of 60 requests an
   hour per address, the buttons stay on the release page, which still works,
-  but the pages say "First release coming soon.", which is no longer true;
-  on the home page it has a line of its own under the buttons. The places
-  to change by hand are marked `<!-- TBD: download link -->` in `site/index.html`.
+  and no version is named. A placeholder stands where it goes while GitHub
+  is asked; if `script.js` itself never arrives, or the request hangs, the
+  placeholder stays. The places to change by hand are marked
+  `<!-- TBD: download link -->` in `site/index.html`.
 - **Nothing in this repository makes the screenshots again**
   ([pictures.md](pictures.md) says how they are made). They are
   `site/img/*.png` and `site/img/demo.mp4`, used by both the app's README and
@@ -137,8 +138,7 @@ Decisions with its reason.
   the 404 one included, rather than served from `site/` or left to the
   system. Google therefore gets each visitor's address, which no consent is
   asked for either (below). Until it arrives, or where it is blocked, the
-  system's font shows. Code stays in the system's monospace. The link
-  preview's picture is still set in the system's font.
+  system's font shows. Code stays in the system's monospace.
 - **The website tells search engines and link previews what it is**: a
   canonical address, `robots.txt` and a sitemap of its two pages, Open Graph
   and X tags, and schema.org data that calls the app free macOS software.

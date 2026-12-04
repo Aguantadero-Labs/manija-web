@@ -130,6 +130,23 @@ code, pre { font-family: var(--mono); font-size: 0.86em; }
   background: color-mix(in srgb, var(--brass-deep) 18%, transparent);
   border: 1px solid color-mix(in srgb, var(--brass-deep) 60%, transparent);
 }
+/* Where the release will be named, until the script has it from GitHub.
+   Without scripts nothing will fill it, so the whole sentence goes. */
+.pending {
+  position: relative;
+  display: inline-block;
+  width: 6em;
+  height: 0.8em;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--brass-deep) 30%, transparent);
+  animation: pending 1.2s ease-in-out infinite alternate;
+}
+.release .version.pending { width: calc(11ch + 18px); height: calc(1.35rem + 2px); }
+@keyframes pending { to { opacity: 0.35; } }
+@media (scripting: none) {
+  [data-release-status] { display: none; }
+  .release[data-release-status] { display: block; visibility: hidden; }
+}
 /* In the hero, the two buttons side by side and as wide as each other, and
    the Homebrew command under them, from the left edge of one to the right
    edge of the other, as tall as they are. The prompt isn't copied. */
@@ -450,5 +467,6 @@ footer .small { margin-top: 10px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .button { transition: none; }
+  .pending { animation: none; }
   .button:hover, .cards.links li:hover { transform: none; }
 }

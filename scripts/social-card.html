@@ -2,11 +2,13 @@
 <!--
   The picture link previews show for manija.sh: site/img/social.png, 1200 by
   630, named by og:image in site/index.html. It is the website's hero: the
-  logo, the name, the tagline and the dark screenshot. Make it again after
-  site/img/hero-dark.png changes, from the repository's root:
+  logo, the name, the tagline and the dark screenshot, in Inter from Google
+  Fonts as the website is. Make it again after site/img/hero-dark.png
+  changes, from the repository's root, with the network up, and look at it:
 
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
     --headless --hide-scrollbars --force-device-scale-factor=1 \
+    --virtual-time-budget=8000 \
     --user-data-dir="$(mktemp -d)" --window-size=1200,630 \
     --screenshot="$PWD/site/img/social.png" "file://$PWD/scripts/social-card.html"
 -->
@@ -14,6 +16,7 @@
 <head>
 <meta charset="utf-8">
 <title>Manija social card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=block">
 <style>
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
   body {
@@ -21,7 +24,7 @@
       radial-gradient(ellipse 62% 340px at 50% 0, rgba(194, 145, 58, 0.26), transparent),
       #0E1013;
     color: #E8E9EB;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     text-align: center;
   }
   .lockup { display: flex; align-items: center; justify-content: center; gap: 22px; margin-top: 44px; }

@@ -3,13 +3,23 @@
   'use strict';
 
   // 1. If a release exists, name it and point the download buttons at its zip.
-  //    No release, no network, a rate limit: the page keeps what it says.
+  //    No release, no network, a rate limit: where the release would be named
+  //    says nothing, and the buttons stay on the release page. The line under
+  //    the hero's buttons keeps its room, so nothing below it moves.
+  var unnamed = function () {
+    document.querySelectorAll('[data-release-status]').forEach(function (el) {
+      if (el.hasAttribute('data-release-line')) el.style.visibility = 'hidden';
+      else el.hidden = true;
+    });
+  };
   var api = 'https://api.github.com/repos/Aguantadero-Labs/manija/releases/latest';
-  if (window.fetch) {
+  if (!window.fetch) {
+    unnamed();
+  } else {
     fetch(api, { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (response) { return response.ok ? response.json() : null; })
       .then(function (release) {
-        if (!release || !release.tag_name) return;
+        if (!release || !release.tag_name) { unnamed(); return; }
         var zip = (release.assets || []).filter(function (asset) {
           return /^Manija-.+\.zip$/.test(asset.name) && asset.browser_download_url;
         })[0];
@@ -29,7 +39,7 @@
           a.href = zip.browser_download_url;
         });
       })
-      .catch(function () {});
+      .catch(unnamed);
   }
 
   // 2. A Copy button on each install command. A screen reader hears what
