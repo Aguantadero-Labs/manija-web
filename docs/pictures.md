@@ -92,6 +92,15 @@ in `site/index.html`, `site/features.html` and the app's `README.md`.
 hero changes, from this repository's root, with the command in that file's
 first lines.
 
+## The GitHub avatar
+
+`scripts/github-avatar.svg` is the avatar of the Aguantadero-Labs
+organization: the app icon made square for GitHub, which rounds the corners
+itself. The app's own icon, with its rounded tile and margin, showed two sets
+of corners there. It is not served by the website. Make it again after the
+logo or the app icon changes, and upload it by hand; the command is in the
+file's first lines.
+
 ## Names and addresses
 
 The README in `../manija-app` loads each picture from

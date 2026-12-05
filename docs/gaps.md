@@ -163,3 +163,9 @@ Decisions with its reason.
   owed a choice before it loads. There is no banner yet; adding one, or
   moving to a counter that sets no cookies, closes this. Serving Inter from
   `site/` would keep visitors' addresses from Google Fonts.
+- **The GitHub organization's avatar is a drawing of its own**,
+  `scripts/github-avatar.svg`, not the app icon: GitHub rounds the corners, so
+  it is square to the edges. It holds a copy of the logo and of the icon's
+  colors, so it renders as one file (`rsvg-convert` will not read the logo
+  from `../site/img/`), and nothing keeps it in step with them or uploads it:
+  GitHub's API sets no avatar.

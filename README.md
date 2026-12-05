@@ -9,6 +9,7 @@ the screenshots and films the app's README shows, which load from here.
 | `site/` | the website: plain HTML, one stylesheet and a small script, no build step. Only this folder is published. |
 | `site/img/` | the screenshots, films, theme windows, logo and link preview |
 | `scripts/social-card.html` | makes `site/img/social.png`, the link preview's picture |
+| `scripts/github-avatar.svg` | the source of the GitHub organization's avatar |
 | `.github/workflows/pages.yml` | publishes `site/` to GitHub Pages on a push to `main` that changes it |
 | [docs/pictures.md](docs/pictures.md) | how the screenshots and films are taken, sized and checked |
 | [docs/gaps.md](docs/gaps.md) | what the website is known not to do, and the decisions behind it |
