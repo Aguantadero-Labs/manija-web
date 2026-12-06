@@ -165,7 +165,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <li>
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m7 9.5 3 2.5-3 2.5"/><path d="M12.5 15H17"/></svg></span>
         <h3>Just a terminal</h3>
-        <p>Your shell runs as it is: no wrapper, no harness, no agent manager, nothing in between, nothing rewritten. Agents get no hooks or shims either; Manija reads their state from the outside. The only addition is Ghostty's standard shell integration for zsh and bash, so it knows when the prompt is back.</p>
+        <p>Your shell runs as it is: no wrapper, no harness, no agent manager, nothing in between, nothing rewritten. Agents get no hooks or shims either; Manija reads their state from the outside. The only addition is Ghostty's standard shell integration for zsh and bash, so it knows when the prompt is back; shells that mark no prompt, such as macOS's bash, dash or tcsh, it reads from the kernel.</p>
       </li>
       <li>
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="5"/><circle cx="8.5" cy="14.5" r="5"/><circle cx="15.5" cy="14.5" r="5"/></svg></span>
@@ -194,7 +194,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <article class="feature">
       <div class="text">
         <h3>Agents at a glance</h3>
-        <p>Every coding agent in the window, in one list, sorted by who needs you most: failed, asking, done, working, idle. Each row shows what the agent is up to, its status and its folder, with badges for its space, the agent and its mode (plan, manual, auto).</p>
+        <p>Every coding agent in the window, in one list, sorted by who needs you most: failed, asking, done, working, idle. Each row shows what the agent is up to, its status and its folder, with badges for its space, the agent, its mode (plan, manual, auto) and the model it answers with and its effort ("Opus 5.5 · high").</p>
         <p>Sub-agents show up under their parent. Click one and Claude Code, Codex or OpenCode opens it in its terminal.</p>
       </div>
       <img class="shot" src="img/agents.png" width="478" height="460" loading="lazy" alt="The Agents tab: four Claude Code agents, one waiting for you, one done and two working, each row led by what the agent is doing, with its folder and badges for its space, the agent and its mode (plan, manual, auto), and two running sub-agents listed under one of them">
@@ -322,15 +322,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <table>
         <caption id="agents-table-caption" class="visually-hidden">What each agent gets</caption>
         <thead>
-          <tr><th scope="col">Agent</th><th scope="col">Status</th><th scope="col">Mode</th><th scope="col">Sub-agents</th><th scope="col">Resume</th><th scope="col">Usage</th></tr>
+          <tr><th scope="col">Agent</th><th scope="col">Status</th><th scope="col">Mode</th><th scope="col">Model</th><th scope="col">Sub-agents</th><th scope="col">Resume</th><th scope="col">Usage</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Claude Code</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
-          <tr><th scope="row">Codex</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
-          <tr><th scope="row">Pi</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
-          <tr><th scope="row">OpenCode</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
-          <tr><th scope="row">Cursor Agent</th><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
-          <tr><th scope="row">The other eight</th><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
+          <tr><th scope="row">Claude Code</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
+          <tr><th scope="row">Codex</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
+          <tr><th scope="row">Pi</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
+          <tr><th scope="row">OpenCode</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
+          <tr><th scope="row">Cursor Agent</th><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
+          <tr><th scope="row">The other eight</th><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
         </tbody>
       </table>
     </div>
