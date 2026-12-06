@@ -44,6 +44,12 @@ Decisions with its reason.
   private to macOS and is what tools such as BetterDisplay use. A macOS
   update could take it away; the shots would then be at one pixel per point
   again, as they were before 0.1.0-alpha.
+- **The Agents tab's picture does not show the model badge.**
+  `site/img/agents.png` was taken before 0.1.5-alpha, whose rows carry a
+  badge with the agent's model and effort ("Opus 5.5 · high"). The text of
+  the home and features pages says so; the picture, its alt text and the
+  app's README, which loads it, show the rows without it until it is taken
+  again in the virtual machine ([pictures.md](pictures.md)).
 - **The film is captures put together, not a recording.** Nothing in the
   guest that can record the screen has the permission to, so
   `site/img/demo.mp4` is about 14 captures a second, eight taken at once,

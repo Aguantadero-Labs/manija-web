@@ -97,7 +97,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="text">
         <h3>The Agents tab</h3>
         <p>Every coding agent in the window, in one list, the ones that need you first: failed, asking, done, working, idle, the latest to change on top of each. The list holds still while the pointer is over it.</p>
-        <p>Each row leads with what the agent says it's doing, its terminal's title, with its status beside it. Under that, its folder (a branch icon in a git worktree), and badges for its space, the agent and its mode.</p>
+        <p>Each row leads with what the agent says it's doing, its terminal's title, with its status beside it. Under that, its folder (a branch icon in a git worktree), and badges for its space, the agent, its mode and its model.</p>
         <p>Sub-agents show up under their parent, for Claude Code, Codex, OpenCode and Pi. Click one and the agent shows it in its terminal; click the agent to get its main conversation back.</p>
       </div>
       <img class="shot" src="img/agents.png" width="478" height="460" loading="lazy" alt="The Agents tab: four Claude Code agents, one waiting for you, one done and two working, each row led by what the agent is doing, with its folder and badges for its space, the agent and its mode (plan, manual, auto), and two running sub-agents listed under one of them">
@@ -107,7 +107,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="text">
         <h3>Modes and status, in the agent's own words</h3>
         <p>The mode badge says what the agent was told it may do: Claude Code's permission mode (manual, accept edits, plan, auto, bypass permissions), OpenCode's agent, Codex's plan mode and approval options, Pi's plan mode. Its icon says what that comes to: plans, asks, edits, acts on its own, unrestricted.</p>
-        <p>Every terminal running a coding agent gets a status icon, read from the process and from what its screen shows. Thirteen agents are recognized.</p>
+        <p>The model badge names the model the agent answers with and its effort, "Opus 5.5 · high", with fast or ultracode after them when on. For Claude Code, Codex, Pi and OpenCode.</p>
+        <p>Every terminal running a coding agent gets a status icon, read from the process and from what its screen shows. Thirteen agents are recognized, also when started by a launcher, a script or a pipeline (<code>ollama launch pi</code>, <code>npx codex</code>).</p>
       </div>
       <div class="text">
         <h3>Agent marks you can tell apart</h3>
@@ -321,7 +322,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </li>
       <li>
         <h3>Your shell, as it is</h3>
-        <p>No wrapper, no harness, no agent manager, nothing in between, nothing rewritten. The only addition is Ghostty's standard shell integration for zsh and bash, so Manija knows when the prompt is back.</p>
+        <p>No wrapper, no harness, no agent manager, nothing in between, nothing rewritten. The only addition is Ghostty's standard shell integration for zsh and bash, so Manija knows when the prompt is back. Shells that mark no prompt, such as macOS's bash, sh, dash, ksh and tcsh, it reads from the kernel: closing a terminal at its prompt asks nothing, and a new tab opens in its folder.</p>
       </li>
       <li>
         <h3>Nothing phones home</h3>
