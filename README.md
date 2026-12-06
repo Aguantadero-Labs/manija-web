@@ -42,3 +42,9 @@ workflow publishes it by hand. Only `site/` is served. The custom domain,
 `manija.sh`, and HTTPS are set in this repository's Settings > Pages, whose
 Source is "GitHub Actions"; the DNS records point at GitHub Pages. manija.sh
 has been served from here since 2026-12-04.
+
+What a release of the app changes here goes in a pull request titled
+`Website for <version>`, labelled `release`, merged once the release is
+published; the app's
+[releasing.md](https://github.com/Aguantadero-Labs/manija/blob/main/docs/releasing.md#releasing-the-next-version)
+has the steps. Nothing enforces it: `main` has no branch protection.
