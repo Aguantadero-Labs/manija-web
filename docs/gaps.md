@@ -24,6 +24,15 @@ Decisions with its reason.
   is asked; if `script.js` itself never arrives, or the request hangs, the
   placeholder stays. The places to change by hand are marked
   `<!-- TBD: download link -->` in `site/index.html`.
+- **The pictures show the old themes, and no Grey or Ash.** After the
+  pictures were taken, the app made Dark and Light black and white, gave
+  the light colored themes stronger colors around their white terminals,
+  set Pink, Orange and Brown Dark further apart from Red and each other, and
+  added a dark and a light Grey and Ash. Every whole-window picture and
+  film in Dark, Light, a light colored theme or those three, `themes.png` (the README's
+  grid) and the carousel of `site/img/themes/` on both pages are stale, and
+  the pages' text still says "nine colors". Take them again and change the text with the release that
+  ships the new themes.
 - **Nothing in this repository makes the screenshots again**
   ([pictures.md](pictures.md) says how they are made). They are
   `site/img/*.png` and `site/img/demo.mp4`, used by both the app's README and
