@@ -68,6 +68,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <p class="tagline">A native macOS terminal for people who run many coding agents at once. Here is all of it, from the Agents tab down to the keyboard shortcuts.</p>
     <nav class="jump" aria-label="On this page">
       <a href="#agents-tab">Agents</a>
+      <a href="#themes">Themes</a>
       <a href="#outputs">Outputs</a>
       <a href="#viewer">Viewer</a>
       <a href="#git">Git</a>
@@ -76,7 +77,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <a href="#usage">Usage</a>
       <a href="#search">Search</a>
       <a href="#windows">Windows</a>
-      <a href="#themes">Themes</a>
       <a href="#safety">Safety</a>
       <a href="#privacy">Privacy</a>
       <a href="#shortcuts">Shortcuts</a>
@@ -101,7 +101,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <p>Each row leads with what the agent says it's doing, its terminal's title, with its status beside it. Under that, its folder (a branch icon in a git worktree), and badges for its space, the agent, its mode and its model.</p>
         <p>Sub-agents show up under their parent, for Claude Code, Codex, OpenCode and Pi. Click one and the agent shows it in its terminal; click the agent to get its main conversation back.</p>
       </div>
-      <img class="shot" src="img/agents.png" width="478" height="460" loading="lazy" alt="The Agents tab: four Claude Code agents, one waiting for you, one done and two working, each row led by what the agent is doing, with its folder and badges for its space, the agent and its mode (plan, manual, auto), and two running sub-agents listed under one of them">
+      <img class="shot" src="img/agents.png" width="478" height="495" loading="lazy" alt="The Agents tab: four Claude Code agents, one waiting for you, one done and two working, each row led by what the agent is doing, with its folder and badges for its space, the agent, its mode (manual, auto, plan) and its model and effort (&quot;Haiku 5.5 · medium&quot;), and sub-agents listed under the two that are working">
     </article>
 
     <article class="feature">
@@ -117,6 +117,43 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <p>Quitting with an agent working, waiting on an answer or running sub-agents gets a stronger warning that names them. Agents with nothing under way don't count: they come back at the next launch.</p>
       </div>
     </article>
+  </div>
+</section>
+
+<section class="wide" aria-labelledby="themes">
+  <div class="wrap">
+    <h2 id="themes" class="section-title">Themes that switch on the fly</h2>
+    <p class="section-lead">Dark and light in black and white, and a dark and light version of grey, ash and nine colors. Pick one from the palette at the top of the sidebar, or View &gt; Theme, and the window switches instantly, terminals included. Each window has its own, so you can tell projects apart at a glance. A new window picks another at random, dark or light like the one it came from; a switch in Settings keeps the same one.</p>
+    <!-- The same carousel as on the home page. -->
+    <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Manija's themes">
+      <div class="deck">
+        <img src="img/themes/dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Dark theme" data-name="Dark">
+        <img src="img/themes/light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Light theme" data-name="Light">
+        <img src="img/themes/grey-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Grey Dark theme" data-name="Grey Dark">
+        <img src="img/themes/grey-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Grey Light theme" data-name="Grey Light">
+        <img src="img/themes/ash-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Ash Dark theme" data-name="Ash Dark">
+        <img src="img/themes/ash-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Ash Light theme" data-name="Ash Light">
+        <img src="img/themes/blue-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Blue Dark theme" data-name="Blue Dark">
+        <img src="img/themes/blue-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Blue Light theme" data-name="Blue Light">
+        <img src="img/themes/purple-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Purple Dark theme" data-name="Purple Dark">
+        <img src="img/themes/purple-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Purple Light theme" data-name="Purple Light">
+        <img src="img/themes/orange-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Orange Dark theme" data-name="Orange Dark">
+        <img src="img/themes/orange-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Orange Light theme" data-name="Orange Light">
+        <img src="img/themes/red-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Red Dark theme" data-name="Red Dark">
+        <img src="img/themes/red-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Red Light theme" data-name="Red Light">
+        <img src="img/themes/green-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Green Dark theme" data-name="Green Dark">
+        <img src="img/themes/green-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Green Light theme" data-name="Green Light">
+        <img src="img/themes/brown-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Brown Dark theme" data-name="Brown Dark">
+        <img src="img/themes/brown-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Brown Light theme" data-name="Brown Light">
+        <img src="img/themes/yellow-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Yellow Dark theme" data-name="Yellow Dark">
+        <img src="img/themes/yellow-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Yellow Light theme" data-name="Yellow Light">
+        <img src="img/themes/pink-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Pink Dark theme" data-name="Pink Dark">
+        <img src="img/themes/pink-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Pink Light theme" data-name="Pink Light">
+        <img src="img/themes/cyan-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Cyan Dark theme" data-name="Cyan Dark">
+        <img src="img/themes/cyan-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Cyan Light theme" data-name="Cyan Light">
+      </div>
+      <p class="carousel-name" aria-live="polite" hidden>Dark</p>
+    </div>
   </div>
 </section>
 
@@ -143,6 +180,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <h2 id="viewer" class="section-title next">Read what the agent wrote</h2>
     <p class="section-lead">A Markdown or plain text file opens beside the terminal, where a split would go: Markdown drawn as a page in the window's theme, plain text as written. It follows the file as the agent keeps writing it.</p>
+    <img class="shot full" src="img/viewer.png" width="1072" height="699" loading="lazy" alt="A Manija window with an agent's terminal on the left and, beside it, the Markdown file it was asked to add to, drawn as a page: the Discount codes heading, a table of three codes with the FREESHIP row it just added, a code block and a numbered list">
     <ul class="cards details">
       <li>
         <h3>One click away</h3>
@@ -200,7 +238,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <pre class="aside"><code>env CLAUDE_CONFIG_DIR=/Users/me/.claude-work claude --model opus --resume &lt;id&gt;</code></pre>
         <p class="small">What Manija types to bring one back, for example. <a href="https://github.com/Aguantadero-Labs/manija/blob/main/docs/agent-resume.md">How resume works</a>.</p>
       </div>
-      <video class="shot film" controls muted loop playsinline preload="metadata" width="1552" height="927" aria-label="Two Manija windows side by side, each split into four terminals with an idle Claude Code agent in each. The app quits and opens again: every terminal types the command that resumes its agent, and all eight conversations come back at once. Nine seconds, in real time but for a second of the app starting.">
+      <video class="shot film" controls muted loop playsinline preload="metadata" width="1552" height="927" aria-label="Two Manija windows side by side, each split into four terminals with an idle Claude Code agent in each. The app quits and opens again: every terminal types the command that resumes its agent, and all eight conversations come back at once. Ten seconds, in real time but for a second of the app starting.">
         <source src="img/restart.mp4" type="video/mp4">
         <a href="img/restart.mp4">A video of eight agents coming back after a restart.</a>
       </video>
@@ -270,39 +308,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <p>Reorder tabs along the tab bar, or drag a terminal over another row of its space in the sidebar.</p>
       </li>
     </ul>
-  </div>
-</section>
-
-<section class="wide" aria-labelledby="themes">
-  <div class="wrap">
-    <h2 id="themes" class="section-title">Themes that switch on the fly</h2>
-    <p class="section-lead">Dark and light in black and white, and a dark and light version of grey, ash and nine colors. Pick one from the palette at the top of the sidebar, or View &gt; Theme, and the window switches instantly, terminals included. Each window has its own, so you can tell projects apart at a glance. A new window picks another at random, dark or light like the one it came from; a switch in Settings keeps the same one.</p>
-    <!-- The same carousel as on the home page. -->
-    <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Manija's themes">
-      <div class="deck">
-        <img src="img/themes/dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Dark theme" data-name="Dark">
-        <img src="img/themes/light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Light theme" data-name="Light">
-        <img src="img/themes/blue-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Blue Dark theme" data-name="Blue Dark">
-        <img src="img/themes/blue-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Blue Light theme" data-name="Blue Light">
-        <img src="img/themes/purple-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Purple Dark theme" data-name="Purple Dark">
-        <img src="img/themes/purple-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Purple Light theme" data-name="Purple Light">
-        <img src="img/themes/orange-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Orange Dark theme" data-name="Orange Dark">
-        <img src="img/themes/orange-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Orange Light theme" data-name="Orange Light">
-        <img src="img/themes/red-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Red Dark theme" data-name="Red Dark">
-        <img src="img/themes/red-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Red Light theme" data-name="Red Light">
-        <img src="img/themes/green-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Green Dark theme" data-name="Green Dark">
-        <img src="img/themes/green-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Green Light theme" data-name="Green Light">
-        <img src="img/themes/brown-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Brown Dark theme" data-name="Brown Dark">
-        <img src="img/themes/brown-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Brown Light theme" data-name="Brown Light">
-        <img src="img/themes/yellow-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Yellow Dark theme" data-name="Yellow Dark">
-        <img src="img/themes/yellow-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Yellow Light theme" data-name="Yellow Light">
-        <img src="img/themes/pink-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Pink Dark theme" data-name="Pink Dark">
-        <img src="img/themes/pink-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Pink Light theme" data-name="Pink Light">
-        <img src="img/themes/cyan-dark.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Cyan Dark theme" data-name="Cyan Dark">
-        <img src="img/themes/cyan-light.webp" width="1072" height="712" loading="lazy" alt="A Manija window in the Cyan Light theme" data-name="Cyan Light">
-      </div>
-      <p class="carousel-name" aria-live="polite" hidden>Dark</p>
-    </div>
   </div>
 </section>
 

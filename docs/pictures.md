@@ -62,8 +62,9 @@ copied here.
 | `outputs.png` | `outputs`, after `outputs.py` | features, README | 2144 wide |
 | `git.png` | `outputs`, with the Git tab clicked | features, README | 2144 wide |
 | `processes.png` | `processes` | features, README | 2144 wide |
+| `viewer.png` | `viewer`, the agent's Markdown file open in the viewer beside it | features | 2144 wide |
 | `themes/<theme>.webp` | `theme <name>`, one per theme | the themes' carousel on home and features | 2144 wide, lossless WebP |
-| `themes.png` | the twenty theme shots (`compose.py themes`) | README only, where nothing can turn a carousel | 3104 wide |
+| `themes.png` | the twenty-four theme shots (`compose.py themes`) | README only, where nothing can turn a carousel | 3104 wide |
 | `social.png` | made from `hero-dark.png` (below) | link previews (`og:image`) | 1200 by 630 |
 | `logo.svg` | the app's `Resources/logo.svg` | every page | |
 

@@ -24,16 +24,6 @@ Decisions with its reason.
   is asked; if `script.js` itself never arrives, or the request hangs, the
   placeholder stays. The places to change by hand are marked
   `<!-- TBD: download link -->` in `site/index.html`.
-- **The pictures show the old themes, and no Grey or Ash.** After the
-  pictures were taken, the app made Dark and Light black and white, gave
-  the light colored themes stronger colors around their white terminals,
-  set Pink, Orange and Brown Dark further apart from Red and each other, and
-  added a dark and a light Grey and Ash. Every whole-window picture and
-  film in Dark, Light, a light colored theme or those three, `themes.png` (the README's
-  grid) and the carousel of `site/img/themes/` on both pages are stale, and
-  the pages' text, brought up to date for 0.1.6-alpha, which ships them,
-  no longer matches them. Take them again. The file viewer, new in that
-  release, has no picture yet, on the features page or the home page.
 - **Nothing in this repository makes the screenshots again**
   ([pictures.md](pictures.md) says how they are made). They are
   `site/img/*.png` and `site/img/demo.mp4`, used by both the app's README and
@@ -54,12 +44,6 @@ Decisions with its reason.
   private to macOS and is what tools such as BetterDisplay use. A macOS
   update could take it away; the shots would then be at one pixel per point
   again, as they were before 0.1.0-alpha.
-- **The Agents tab's picture does not show the model badge.**
-  `site/img/agents.png` was taken before 0.1.5-alpha, whose rows carry a
-  badge with the agent's model and effort ("Opus 5.5 · high"). The text of
-  the home and features pages says so; the picture, its alt text and the
-  app's README, which loads it, show the rows without it until it is taken
-  again in the virtual machine ([pictures.md](pictures.md)).
 - **The film is captures put together, not a recording.** Nothing in the
   guest that can record the screen has the permission to, so
   `site/img/demo.mp4` is about 14 captures a second, eight taken at once,
@@ -85,20 +69,22 @@ Decisions with its reason.
   capture of one window fails while the app is quitting or starting, which
   is the moment the film is for. So the virtual machine's display is
   captured whole, with a black window behind everything instead of the
-  desktop and the Dock hidden, and cut to the two windows. One capture came
-  back after a later one and was left out: captures taken side by side can
-  finish out of order. Every frame used is read for the real email and
+  desktop and the Dock hidden, and cut to the two windows. Captures taken
+  side by side can finish out of order: those that came back after a later
+  one were left out. Every frame used is read for the real email and
   name with Vision's text recognition before the film is made. A second of
   the black display while the app starts again is cut out, leaving 0.4
-  seconds of it, so the film is in real time except there. The one made
-  again for 0.1.3-alpha went past the moment every terminal types its
-  resume command too quickly to see, so the earlier film was kept.
+  seconds of it, so the film is in real time except there. The captures
+  stop for over a second while the windows come back, so the film holds
+  the empty terminals for that long and catches one terminal typing its
+  resume line; the others type theirs between captures.
 - **The Outputs and Git pictures show pull requests, an artifact and links
   that were never made.** The virtual machine has no GitHub login and
   publishes nothing, so after the agent in the picture has done its work
   for real (the code, the test, the Markdown file it wrote), a script in
   `../manija-vm` (`guest/outputs.py`) adds lines to its conversation as
-  Claude Code writes them: two pull requests on `acme-shop/storefront`, an
+  Claude Code writes them: two pull requests on `acme-shop/storefront`, as
+  the results of a `gh pr create` with what Claude Code reads off them, an
   artifact and three links. The demo repository has that GitHub remote so
   the Git tab lists them. Manija reads them as it would real ones.
 - **The website was looked at in Chrome only.** Both pages, the home page
