@@ -12,7 +12,7 @@
 ## Website
 
 - [Home](https://manija.sh/): overview, screenshots, supported agents and install steps
-- [Features](https://manija.sh/features.html): the tabs, resume, usage, search, windows, themes, safety, privacy and keyboard shortcuts
+- [Features](https://manija.sh/features.html): the tabs, the file viewer, resume, usage, search, windows, themes, safety, privacy and keyboard shortcuts
 
 ## Documentation
 

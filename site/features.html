@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Features · Manija: a terminal and coding agent manager for macOS</title>
-<meta name="description" content="Everything Manija does: the Agents, Outputs, Git and Processes tabs, agents that come back after a restart, plan usage per account, search, windows, spaces, splits and themes.">
+<meta name="description" content="Everything Manija does: the Agents, Outputs, Git and Processes tabs, agents that come back after a restart, plan usage per account, search, windows, spaces, splits, themes and the file viewer.">
 <link rel="canonical" href="https://manija.sh/features.html">
 <meta name="robots" content="max-image-preview:large">
 <meta name="color-scheme" content="dark light">
@@ -69,6 +69,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <nav class="jump" aria-label="On this page">
       <a href="#agents-tab">Agents</a>
       <a href="#outputs">Outputs</a>
+      <a href="#viewer">Viewer</a>
       <a href="#git">Git</a>
       <a href="#processes">Processes</a>
       <a href="#resume">Resume</a>
@@ -127,7 +128,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <ul class="cards details">
       <li>
         <h3>Open anything</h3>
-        <p>A link opens in the browser and a file opens in its app. The folder button on hover shows a file in Finder. A file that's gone is struck through and opens its folder. A link whose address is all ids shows its title instead.</p>
+        <p>A link opens in the browser. A Markdown or text file opens in the viewer beside the terminal, any other file in its app. The folder button on hover shows a file in Finder. A file that's gone is struck through and opens its folder. A link whose address is all ids shows its title instead.</p>
       </li>
       <li>
         <h3>Code is the Git tab's</h3>
@@ -139,6 +140,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </li>
     </ul>
     <p class="small center">Claude Code for now. It keeps names, paths and links, never what was said, and looks only while the tab is showing.</p>
+
+    <h2 id="viewer" class="section-title next">Read what the agent wrote</h2>
+    <p class="section-lead">A Markdown or plain text file opens beside the terminal, where a split would go: Markdown drawn as a page in the window's theme, plain text as written. It follows the file as the agent keeps writing it.</p>
+    <ul class="cards details">
+      <li>
+        <h3>One click away</h3>
+        <p>Click the file in the Outputs tab, or hold Command and click its path in a terminal, an agent's conversation included. A file already open is shown where it is.</p>
+      </li>
+      <li>
+        <h3>A page, not a dump</h3>
+        <p>Headings, lists, quotes, code, tables and links, and pictures that are files on this Mac, never ones from the web. A link to a heading scrolls to it, and a code block has a copy button.</p>
+      </li>
+      <li>
+        <h3>Part of the tab</h3>
+        <p>It splits, takes the keyboard and closes with ⌘W like a terminal, and is saved with the window. ⌘+, ⌘- and ⌘0 size the letters.</p>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -202,7 +220,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="wide" aria-labelledby="search">
   <div class="wrap">
     <h2 id="search" class="section-title">Search, in a few keys</h2>
-    <p class="section-lead">Press ⌘P, or the magnifying glass at the top of the sidebar, and type a few letters to jump to any window, space, terminal or agent, in any window. The ones in front of you come first; the rest carry their window's color.</p>
+    <p class="section-lead">Press ⌘P, or the magnifying glass at the top of the sidebar, and type a few letters to jump to any window, space, terminal or agent, in any window. The ones in front of you come first; the rest carry their window's color. It does a few things too: a new window, space, terminal or split, or another theme.</p>
     <img class="shot full" src="img/search.png" width="1072" height="699" loading="lazy" alt="A Manija window with the search open over it: the query &quot;in&quot; matches spaces, an agent and a terminal in this window, then windows, spaces and a terminal of two other windows, each marked in its window's color">
     <ul class="cards details">
       <li>
@@ -258,7 +276,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="wide" aria-labelledby="themes">
   <div class="wrap">
     <h2 id="themes" class="section-title">Themes that switch on the fly</h2>
-    <p class="section-lead">Dark, light, and a dark and light version of nine colors. Pick one from the palette at the top of the sidebar, or View &gt; Theme, and the window switches instantly, terminals included. Each window has its own, so you can tell projects apart at a glance. A new window picks another at random, dark or light like the one it came from; a switch in Settings keeps the same one.</p>
+    <p class="section-lead">Dark and light in black and white, and a dark and light version of grey, ash and nine colors. Pick one from the palette at the top of the sidebar, or View &gt; Theme, and the window switches instantly, terminals included. Each window has its own, so you can tell projects apart at a glance. A new window picks another at random, dark or light like the one it came from; a switch in Settings keeps the same one.</p>
     <!-- The same carousel as on the home page. -->
     <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Manija's themes">
       <div class="deck">
@@ -347,7 +365,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <tr><th scope="col">What</th><th scope="col">Keys</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Search windows, spaces, terminals and agents</th><td><kbd>⌘P</kbd></td></tr>
+          <tr><th scope="row">Search windows, spaces, terminals and agents, and run actions</th><td><kbd>⌘P</kbd></td></tr>
           <tr><th scope="row">New tab</th><td><kbd>⌘T</kbd></td></tr>
           <tr><th scope="row">New space</th><td><kbd>⌘N</kbd></td></tr>
           <tr><th scope="row">New window</th><td><kbd>⇧⌘N</kbd></td></tr>

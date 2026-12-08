@@ -276,6 +276,7 @@ blockquote p + p { color: var(--muted); margin-top: 4px; }
 section { padding: 72px 0; }
 .features, .agents, .releases { background: var(--background); border-block: 1px solid var(--border); }
 .section-title { font-size: clamp(1.7rem, 4.4vw, 2.5rem); text-align: center; text-wrap: balance; }
+.section-title.next { margin-top: 72px; }
 .section-lead { color: var(--muted); text-align: center; max-width: 44em; margin: 14px auto 40px; text-wrap: pretty; }
 
 .feature {
