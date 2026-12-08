@@ -31,8 +31,9 @@ Decisions with its reason.
   added a dark and a light Grey and Ash. Every whole-window picture and
   film in Dark, Light, a light colored theme or those three, `themes.png` (the README's
   grid) and the carousel of `site/img/themes/` on both pages are stale, and
-  the pages' text still says "nine colors". Take them again and change the text with the release that
-  ships the new themes.
+  the pages' text, brought up to date for 0.1.6-alpha, which ships them,
+  no longer matches them. Take them again. The file viewer, new in that
+  release, has no picture yet, on the features page or the home page.
 - **Nothing in this repository makes the screenshots again**
   ([pictures.md](pictures.md) says how they are made). They are
   `site/img/*.png` and `site/img/demo.mp4`, used by both the app's README and
