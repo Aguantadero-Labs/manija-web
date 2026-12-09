@@ -160,12 +160,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="wide" aria-labelledby="outputs">
   <div class="wrap">
     <h2 id="outputs" class="section-title">Outputs: what the agent made</h2>
-    <p class="section-lead">The Outputs tab lists what the agent in the terminal you're in has made and pointed at in its current conversation, newest first: pull requests, published artifacts, files it changed, links, and the files it read. Pull requests already merged drop off.</p>
+    <p class="section-lead">The Outputs tab lists what the agent in the terminal you're in has made and pointed at in its current conversation, newest first, a file by when it last changed if that's later than when the agent named it: pull requests, published artifacts, files it changed, links, and the files it read. Pull requests already merged drop off.</p>
     <img class="shot full" src="img/outputs.png" width="1072" height="699" loading="lazy" alt="A Manija window with the Outputs tab open in the right panel: two pull requests, an artifact, a Markdown file the agent wrote, three links it fetched or named, and a Code line saying it changed three files in the storefront repository">
     <ul class="cards details">
       <li>
         <h3>Open anything</h3>
-        <p>A link opens in the browser. A Markdown or text file opens in the viewer beside the terminal, any other file in its app. The folder button on hover shows a file in Finder. A file that's gone is struck through and opens its folder. A link whose address is all ids shows its title instead.</p>
+        <p>A link opens in the browser. A Markdown or text file opens in the viewer beside the terminal, any other file in its app if it's a kind you read; a script opens as text. The folder button on hover shows a file in Finder. A file that's gone is struck through and opens its folder. A link whose address is all ids shows its title instead.</p>
       </li>
       <li>
         <h3>Code is the Git tab's</h3>
@@ -316,8 +316,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <h2 id="safety" class="section-title">Nothing lost, nothing run behind your back</h2>
     <ul class="cards">
       <li>
-        <h3>Pastes that could run commands</h3>
-        <p>Manija asks before a paste that could run commands in your shell.</p>
+        <h3>Pastes and clicks that could run</h3>
+        <p>Manija asks before a paste that could run commands in your shell. A link or path you Command-click opens and never runs: a script opens as text, and an app or installer is only shown in Finder.</p>
       </li>
       <li>
         <h3>Your clipboard is yours</h3>
