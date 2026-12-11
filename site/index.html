@@ -194,8 +194,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <article class="feature">
       <div class="text">
         <h3>Agents at a glance</h3>
-        <p>Every coding agent in the window, in one list, sorted by who needs you most: failed, asking, done, working, idle. Each row shows what the agent is up to, its status and its folder, with badges for its space, the agent, its mode (plan, manual, auto) and the model it answers with and its effort ("Opus 5.5 · high").</p>
-        <p>Sub-agents show up under their parent. Click one and Claude Code, Codex or OpenCode opens it in its terminal.</p>
+        <p>Every coding agent in the window, in one list, sorted by who needs you most: failed, asking, done, working, in background, idle. Each row shows what the agent is up to, its status and its folder, with badges for its space, the agent, its mode (plan, manual, auto) and the model it answers with and its effort ("Opus 5.5 · high").</p>
+        <p>Sub-agents show up under their parent. Click one and Claude Code, Codex or OpenCode opens it in its terminal. What Claude Code or Codex left running in the background is listed there too.</p>
       </div>
       <img class="shot" src="img/agents.png" width="478" height="495" loading="lazy" alt="The Agents tab: four Claude Code agents, one waiting for you, one done and two working, each row led by what the agent is doing, with its folder and badges for its space, the agent, its mode (manual, auto, plan) and its model and effort (&quot;Haiku 5.5 · medium&quot;), and sub-agents listed under the two that are working">
     </article>
@@ -296,11 +296,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </a></li>
       <li><a href="features.html#privacy">
         <h3>libghostty inside</h3>
-        <p>Every terminal runs on libghostty, in a native macOS app, with your shell as it is: no wrapper, nothing rewritten.</p>
+        <p>Every terminal runs on libghostty, in a native macOS app, with your shell as it is: no wrapper, nothing rewritten. ⌘F finds what scrolled by.</p>
       </a></li>
       <li><a href="features.html#windows">
         <h3>Spaces, tabs and splits</h3>
-        <p>Spaces with an emoji, tabs you drag around, up to four terminals a tab, all saved with the window.</p>
+        <p>Spaces with an emoji that move between windows, tabs you drag around, up to four terminals a tab, all saved with the window.</p>
       </a></li>
       <li><a href="features.html#safety">
         <h3>Nothing lost by accident</h3>
@@ -326,15 +326,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <table>
         <caption id="agents-table-caption" class="visually-hidden">What each agent gets</caption>
         <thead>
-          <tr><th scope="col">Agent</th><th scope="col">Status</th><th scope="col">Mode</th><th scope="col">Model</th><th scope="col">Sub-agents</th><th scope="col">Resume</th><th scope="col">Usage</th></tr>
+          <tr><th scope="col">Agent</th><th scope="col">Status</th><th scope="col">Mode</th><th scope="col">Model</th><th scope="col">Sub-agents</th><th scope="col">Background</th><th scope="col">Resume</th><th scope="col">Usage</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">Claude Code</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
-          <tr><th scope="row">Codex</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
-          <tr><th scope="row">Pi</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
-          <tr><th scope="row">OpenCode</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
-          <tr><th scope="row">Cursor Agent</th><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
-          <tr><th scope="row">The other eight</th><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
+          <tr><th scope="row">Claude Code</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
+          <tr><th scope="row">Codex</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td>yes</td></tr>
+          <tr><th scope="row">Pi</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
+          <tr><th scope="row">OpenCode</th><td>yes</td><td>yes</td><td>yes</td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
+          <tr><th scope="row">Cursor Agent</th><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
+          <tr><th scope="row">The other eight</th><td>yes</td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td><td><span aria-hidden="true">–</span><span class="visually-hidden">no</span></td></tr>
         </tbody>
       </table>
     </div>
