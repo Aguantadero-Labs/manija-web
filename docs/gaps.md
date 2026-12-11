@@ -36,6 +36,12 @@ Decisions with its reason.
   (`.shot.full` in `site/style.css`); the films are left as they come.
   The close-ups (the Agents tab and the usage card) and the themes' windows are
   kept at the captures' own two pixels per point and shown at half.
+- **What 0.1.8-alpha added has no picture.** The find bar (⌘F), tasks
+  left running in the background under an agent in the Agents tab, the
+  arrows at the ends of a full tab bar, and a space moved to another window
+  are described on the features page in words only, and `agents.png` shows
+  no agent "in background". Taking them means a session in the virtual
+  machine; nothing shown is wrong, only not shown.
 - **The screenshots are taken on a display that is not there.** The virtual
   machine's own display is 1920 by 1200 pixels, set by agent-desktop, and
   its largest HiDPI mode is 1024 by 640 points, too small for a 1440 by 900

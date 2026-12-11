@@ -97,9 +97,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <article id="agents-tab" class="feature">
       <div class="text">
         <h3>The Agents tab</h3>
-        <p>Every coding agent in the window, in one list, the ones that need you first: failed, asking, done, working, idle, the latest to change on top of each. The list holds still while the pointer is over it.</p>
+        <p>Every coding agent in the window, in one list, the ones that need you first: failed, asking, done, working, in background, idle, the latest to change on top of each. The list holds still while the pointer is over it.</p>
         <p>Each row leads with what the agent says it's doing, its terminal's title, with its status beside it. Under that, its folder (a branch icon in a git worktree), and badges for its space, the agent, its mode and its model.</p>
         <p>Sub-agents show up under their parent, for Claude Code, Codex, OpenCode and Pi. Click one and the agent shows it in its terminal; click the agent to get its main conversation back.</p>
+        <p>What Claude Code or Codex left running in the background, a monitor or a command, is listed under the agent too, by the start of its command. While one runs, the agent is "in background" rather than idle.</p>
       </div>
       <img class="shot" src="img/agents.png" width="478" height="495" loading="lazy" alt="The Agents tab: four Claude Code agents, one waiting for you, one done and two working, each row led by what the agent is doing, with its folder and badges for its space, the agent, its mode (manual, auto, plan) and its model and effort (&quot;Haiku 5.5 · medium&quot;), and sub-agents listed under the two that are working">
     </article>
@@ -114,7 +115,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="text">
         <h3>Agent marks you can tell apart</h3>
         <p>Each agent's badge carries the mark of the company or project behind it, in one muted tone, so color stays free for the status. The usage card shows the same marks.</p>
-        <p>Quitting with an agent working, waiting on an answer or running sub-agents gets a stronger warning that names them. Agents with nothing under way don't count: they come back at the next launch.</p>
+        <p>Quitting with an agent working, waiting on an answer, running sub-agents or with tasks left in the background gets a stronger warning that names them, and closing its terminal says what will stop. Agents with nothing under way don't count: they come back at the next launch.</p>
       </div>
     </article>
   </div>
@@ -160,7 +161,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="wide" aria-labelledby="outputs">
   <div class="wrap">
     <h2 id="outputs" class="section-title">Outputs: what the agent made</h2>
-    <p class="section-lead">The Outputs tab lists what the agent in the terminal you're in has made and pointed at in its current conversation, newest first, a file by when it last changed if that's later than when the agent named it: pull requests, published artifacts, files it changed, links, and the files it read. Pull requests already merged drop off.</p>
+    <p class="section-lead">The Outputs tab lists what the agent in the terminal you're in has made and pointed at in its current conversation, newest first, a file by when it last changed if that's later than when the agent named it: pull requests, published artifacts, the files and folders it named in its answers (a PDF its script made, say), files it changed, links, and the files it read. Pull requests already merged drop off.</p>
     <img class="shot full" src="img/outputs.png" width="1072" height="699" loading="lazy" alt="A Manija window with the Outputs tab open in the right panel: two pull requests, an artifact, a Markdown file the agent wrote, three links it fetched or named, and a Code line saying it changed three files in the storefront repository">
     <ul class="cards details">
       <li>
@@ -280,12 +281,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="wide alt" aria-labelledby="windows">
   <div class="wrap">
     <h2 id="windows" class="section-title">Windows, spaces, tabs and splits</h2>
-    <p class="section-lead">Open as many windows as you like. Windows hold spaces, spaces hold tabs, and a tab splits into up to four terminals. Every window keeps its own layout, title, theme and panels, and comes back as you left it.</p>
+    <p class="section-lead">Open as many windows as you like. Windows hold spaces, spaces hold tabs, and a tab splits into up to four terminals. Every window keeps its own layout, title, theme and panels, and comes back as you left it. A space moves from one window to another, still running.</p>
     <img class="shot full" src="img/windows.png" width="1072" height="563" loading="lazy" alt="Three Manija windows overlapping, each with its own title and theme: Shop in Dark with the Processes tab, Ops in Yellow Light, and Billing in Purple Dark with the Git tab">
     <ul class="cards details">
       <li>
         <h3>Spaces with an emoji</h3>
-        <p>The sidebar lists each space and its terminals. Drag to reorder spaces, rename them and give each an emoji. Drop a terminal on another space and it moves there as a new tab, still running.</p>
+        <p>The sidebar lists each space and its terminals. Drag to reorder spaces, rename them and give each an emoji. Drop a terminal on another space and it moves there as a new tab, still running. A whole space moves to another window, or a new one, from its menu, Window &gt; Move Space to, or by dragging it to another window's sidebar.</p>
       </li>
       <li>
         <h3>Splits that line up</h3>
@@ -301,11 +302,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </li>
       <li>
         <h3>Room to work</h3>
-        <p>Hide the sidebar or the right panel, or drag either to as much as 40% of the window. A narrower window narrows them, and gives the width back when it grows.</p>
+        <p>Hide the sidebar or the right panel, or drag either to as much as 40% of the window. A narrower window narrows them, and gives the width back when it grows. Double-click the tab bar, or under the spaces, to zoom the window.</p>
       </li>
       <li>
-        <h3>Drag tabs around</h3>
-        <p>Reorder tabs along the tab bar, or drag a terminal over another row of its space in the sidebar.</p>
+        <h3>Tabs, as many as you like</h3>
+        <p>Reorder tabs along the tab bar, or drag a terminal over another row of its space in the sidebar. When there are more than fit, arrows at the ends of the bar bring the rest into view.</p>
       </li>
     </ul>
   </div>
@@ -341,7 +342,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <ul class="cards">
       <li>
         <h3>libghostty inside</h3>
-        <p>Every terminal runs on libghostty, inside a native macOS app.</p>
+        <p>Every terminal runs on libghostty, inside a native macOS app. ⌘F finds text on its screen and in its scrollback as you type, and counts the matches.</p>
       </li>
       <li>
         <h3>Your shell, as it is</h3>
@@ -374,6 +375,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <tr><th scope="row">New tab</th><td><kbd>⌘T</kbd></td></tr>
           <tr><th scope="row">New space</th><td><kbd>⌘N</kbd></td></tr>
           <tr><th scope="row">New window</th><td><kbd>⇧⌘N</kbd></td></tr>
+          <tr><th scope="row">Find in the terminal</th><td><kbd>⌘F</kbd></td></tr>
+          <tr><th scope="row">Next and previous match</th><td><kbd>⌘G</kbd> <kbd>⇧⌘G</kbd></td></tr>
+          <tr><th scope="row">Find the selection</th><td><kbd>⌘E</kbd></td></tr>
           <tr><th scope="row">Split right</th><td><kbd>⌘D</kbd></td></tr>
           <tr><th scope="row">Split down</th><td><kbd>⇧⌘D</kbd></td></tr>
           <tr><th scope="row">Next and previous tab</th><td><kbd>⌘}</kbd> <kbd>⌘{</kbd></td></tr>

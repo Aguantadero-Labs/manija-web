@@ -4,7 +4,7 @@
 
 - Runs on macOS 14 or later, on Apple silicon or Intel. Terminals are libghostty surfaces.
 - Install with `brew install aguantadero-labs/tap/manija`, or download the zip from the [latest release](https://github.com/Aguantadero-Labs/manija/releases/latest). The app is not notarized by Apple; the installing page says what that means for each way of installing.
-- Recognizes Claude Code, Codex, Gemini CLI, OpenCode, Amp, Cursor Agent, Copilot CLI, Aider, Droid, Qwen Code, Goose, Crush and Pi, and shows each one's status. Mode, model, sub-agents, resume, plan usage and outputs are supported for only some of them; the agent support page has the table and says what is unverified.
+- Recognizes Claude Code, Codex, Gemini CLI, OpenCode, Amp, Cursor Agent, Copilot CLI, Aider, Droid, Qwen Code, Goose, Crush and Pi, and shows each one's status. Mode, model, sub-agents, background tasks, resume, plan usage and outputs are supported for only some of them; the agent support page has the table and says what is unverified.
 - No hooks or shims are installed into agents. There is no account, sign-in or telemetry in the app. It asks the internet for Claude plan usage and for new versions, and each can be switched off in Settings.
 - This website, unlike the app, counts its visits with Google Analytics.
 - *Manija* is Spanish for "handle".
