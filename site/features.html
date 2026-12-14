@@ -98,7 +98,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="text">
         <h3>The Agents tab</h3>
         <p>Every coding agent in the window, in one list, the ones that need you first: failed, asking, done, working, in background, idle, the latest to change on top of each. The list holds still while the pointer is over it.</p>
-        <p>Each row leads with what the agent says it's doing, its terminal's title, with its status beside it. Under that, its folder (a branch icon in a git worktree), and badges for its space, the agent, its mode and its model.</p>
+        <p>Each row leads with what the agent says it's doing, its terminal's title, with its status beside it. Under that, its space, and after the agent's mark the model it answers with and its mode. In a narrow panel the space keeps its emoji and the model its name.</p>
+        <p>The row of the terminal in front adds its folder (a branch icon in a git worktree). Click the icon to open the folder in Finder, or hold Option, which turns it into a terminal icon, and click for a new terminal there, beside the one you're in.</p>
         <p>Sub-agents show up under their parent, for Claude Code, Codex, OpenCode and Pi. Click one and the agent shows it in its terminal; click the agent to get its main conversation back.</p>
         <p>What Claude Code or Codex left running in the background, a monitor or a command, is listed under the agent too, by the start of its command. While one runs, the agent is "in background" rather than idle.</p>
       </div>
@@ -108,13 +109,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <article class="feature">
       <div class="text">
         <h3>Modes and status, in the agent's own words</h3>
-        <p>The mode badge says what the agent was told it may do: Claude Code's permission mode (manual, accept edits, plan, auto, bypass permissions), OpenCode's agent, Codex's plan mode and approval options, Pi's plan mode. Its icon says what that comes to: plans, asks, edits, acts on its own, unrestricted.</p>
-        <p>The model badge names the model the agent answers with and its effort, "Opus 5.5 · high", with fast or ultracode after them when on. For Claude Code, Codex, Pi and OpenCode.</p>
+        <p>The mode says what the agent was told it may do: Claude Code's permission mode (manual, accept edits, plan, auto, bypass permissions), OpenCode's agent, Codex's plan mode and approval options, Pi's plan mode. Its icon says what that comes to: plans, asks, edits, acts on its own, unrestricted.</p>
+        <p>The model is the one the agent answers with, and its effort, "Opus 5.5 · high", with fast or ultracode after them when on. For Claude Code, Codex, Pi and OpenCode.</p>
         <p>Every terminal running a coding agent gets a status icon, read from the process and from what its screen shows. Thirteen agents are recognized, also when started by a launcher, a script or a pipeline (<code>ollama launch pi</code>, <code>npx codex</code>).</p>
       </div>
       <div class="text">
         <h3>Agent marks you can tell apart</h3>
-        <p>Each agent's badge carries the mark of the company or project behind it, in one muted tone, so color stays free for the status. The usage card shows the same marks.</p>
+        <p>Each agent is shown by the mark of the company or project behind it, in one muted tone, so color stays free for the status. The usage card shows the same marks.</p>
         <p>Quitting with an agent working, waiting on an answer, running sub-agents or with tasks left in the background gets a stronger warning that names them, and closing its terminal says what will stop. Agents with nothing under way don't count: they come back at the next launch.</p>
       </div>
     </article>
@@ -166,7 +167,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <ul class="cards details">
       <li>
         <h3>Open anything</h3>
-        <p>A link opens in the browser. A Markdown or text file opens in the viewer beside the terminal, any other file in its app if it's a kind you read; a script opens as text. The folder button on hover shows a file in Finder. A file that's gone is struck through and opens its folder. A link whose address is all ids shows its title instead.</p>
+        <p>A link opens in the browser. A Markdown or text file opens in the viewer beside the terminal, any other file in its app if it's a kind you read; a script opens as text. The folder button on hover shows a file in Finder; Option-click it for a terminal in that folder. A file that's gone is struck through and opens its folder. A link whose address is all ids shows its title instead.</p>
       </li>
       <li>
         <h3>Code is the Git tab's</h3>
@@ -215,7 +216,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </li>
       <li>
         <h3>Finder and paths</h3>
-        <p>The folder button on hover over the header, or over a repository in the list, opens its folder in Finder; its menu copies the path.</p>
+        <p>The folder button on hover over the header, or over a repository in the list, opens its folder in Finder, or with Option held a terminal in it; its menu copies the path.</p>
       </li>
     </ul>
   </div>
