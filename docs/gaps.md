@@ -38,7 +38,9 @@ Decisions with its reason.
   kept at the captures' own two pixels per point and shown at half.
 - **Some of what 0.1.8-alpha added has no picture.** The find bar (⌘F),
   the arrows at the ends of a full tab bar, and a space moved to another
-  window are described on the features page in words only. The hero, the
+  window are described on the features page in words only, and so is what
+  0.1.10-alpha added: the find bar in the viewer and the folded usage
+  card's tooltips. The hero, the
   film and `agents.png` show a command an agent left running in the
   background (the hero's "cart total" agent is asked to leave
   `node --test --watch` running), but under an agent still marked done: none
