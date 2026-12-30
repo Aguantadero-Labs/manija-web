@@ -40,7 +40,8 @@ Decisions with its reason.
   the arrows at the ends of a full tab bar, and a space moved to another
   window are described on the features page in words only, and so is what
   0.1.10-alpha added: the find bar in the viewer and the folded usage
-  card's tooltips. The hero, the
+  card's tooltips, and the usage card's Credits line from 0.1.12-alpha,
+  which no account in the virtual machine has. The hero, the
   film and `agents.png` show a command an agent left running in the
   background (the hero's "cart total" agent is asked to leave
   `node --test --watch` running), but under an agent still marked done: none
