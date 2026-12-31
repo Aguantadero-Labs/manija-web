@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- What this page may load and run, and from where: its own files, the
+     font, GitHub's API for the version, and Google's tag for Analytics.
+     Nothing written into the page runs, and nothing loads from anywhere
+     else. docs/gaps.md in this repository says why, and what it leaves. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self'; connect-src https://api.github.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found · Manija</title>
 <meta name="robots" content="noindex">
