@@ -373,7 +373,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <p class="small">It downloads the same zip, checks it and puts the app in /Applications. macOS doesn't hold back what <code>curl</code> downloads, which also means it checks nothing: you're trusting this repository. The <a href="https://github.com/Aguantadero-Labs/manija/blob/main/scripts/install.sh">script</a> is short. Run it again to update.</p>
         </div>
         <div class="code how">
-          <pre tabindex="0" data-copy="the install command"><code>curl -fsSL https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/scripts/install.sh | sh</code></pre>
+          <pre tabindex="0" data-copy="the install command"><code>curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/scripts/install.sh | sh</code></pre>
         </div>
       </li>
       <li>
