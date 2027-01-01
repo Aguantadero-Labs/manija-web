@@ -24,6 +24,21 @@ Decisions with its reason.
   is asked; if `script.js` itself never arrives, or the request hangs, the
   placeholder stays. The places to change by hand are marked
   `<!-- TBD: download link -->` in `site/index.html`.
+- **The pages run whatever Google serves as the Analytics tag.**
+  `gtag/js` comes from `www.googletagmanager.com` each time, it changes, so
+  there is no hash to hold it to, and it runs with the page's rights: it
+  could rewrite the install command. The pages' policy does not narrow that,
+  nor a change made to this repository or to its Pages settings. Dropping
+  Analytics, or a counter served from `site/`, closes it.
+- **The pages' policy was tried in one browser, from this Mac.** On
+  2026-12-31 the three pages were served from a local folder and loaded in
+  Chrome: nothing was refused, the font, the version and the Copy buttons
+  were there, and the tag's report to Analytics was answered. Two visits
+  from `127.0.0.1` went to the property that way. Not seen: the pages on
+  manija.sh itself, Safari and Firefox, and whether Analytics shows visits
+  as it did through Tag Manager. A `meta` policy cannot say who may show a
+  page in a frame, so another site still can. The Tag Manager container is
+  still there on Google's side, unused, and is deleted there.
 - **Nothing in this repository makes the screenshots again**
   ([pictures.md](pictures.md) says how they are made). They are
   `site/img/*.png` and `site/img/demo.mp4`, used by both the app's README and
@@ -141,13 +156,34 @@ Decisions with its reason.
   documentation file a page; the site links to the docs on GitHub rather
   than rendering them. `.github/workflows/pages.yml` publishes `site/`
   alone, so this repository's own notes and scripts are not served.
-- **The website counts its visits with Google Analytics**, through a Google
-  Tag Manager container (`GTM-WB4VZ547`, in the head of `site/index.html`),
-  so there is some measure of who comes once the app is public. What the
-  container does is set in Tag Manager, not here. The page's other requests
-  elsewhere are for its font and the release lookup to GitHub's API, and it
-  is whole without any of them. The footer says so about the counting. The
-  app itself has no analytics.
+- **The website counts its visits with Google Analytics**, through Google's
+  own tag for the property (`G-9V03079J6Y`: `site/count.js` and the line
+  after it in the head of both pages), so there is some measure of who comes
+  once the app is public. Until 2026-12-31 it was a Google Tag Manager
+  container (`GTM-WB4VZ547`). Whoever can sign in to Tag Manager can give a
+  container scripts of their own, which then run on the page with nothing
+  changing in this repository, and this is the page people copy the app's
+  install command from. The container held the Analytics tag and nothing
+  else, so the tag is loaded directly and what runs here is set here. The
+  page's other requests elsewhere are for its font and the release lookup to
+  GitHub's API, and it is whole without any of them. The footer says so
+  about the counting. The app itself has no analytics.
+- **Each page says what it may load and run**, in a `Content-Security-Policy`
+  `meta` tag at the top of its head (GitHub Pages sends no header of the
+  kind): its own files, the font from Google Fonts, GitHub's API, Google's
+  tag and the addresses Analytics reports to. No script or style written
+  into a page runs, which is why the tag is set up in a file, `count.js`,
+  and not in a snippet, and why nothing here has a `style` attribute.
+  Something that gets written into a page, or loaded from anywhere else,
+  does nothing. A policy alone, with Tag Manager kept, was the other choice:
+  it would have had to let the container's scripts run, which is the thing
+  to stop. A new page gets the same tag; a new host a page needs is added to
+  it on every page.
+- **The workflow's actions are named by commit, not by tag** (`pages.yml`),
+  with the release each is in a comment beside it. A tag can be moved to
+  other code, and what runs there publishes the site. To take a newer
+  release of one, `gh api repos/actions/checkout/commits/v7.0.2 --jq .sha`
+  gives the commit to write, for whichever action and release it is.
 - **The website's font is Inter, loaded from Google Fonts**, on every page,
   the 404 one included, rather than served from `site/` or left to the
   system. Google therefore gets each visitor's address, which no consent is

@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- What this page may load and run, and from where: its own files, the
+     font, GitHub's API for the version, and Google's tag for Analytics.
+     Nothing written into the page runs, and nothing loads from anywhere
+     else. docs/gaps.md in this repository says why, and what it leaves. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self'; connect-src https://api.github.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manija: a terminal and coding agent manager for macOS</title>
 <meta name="description" content="A native macOS terminal for running many coding agents at once, like Claude Code and Codex. See which one needs you and get them all back after a restart.">
@@ -74,16 +79,14 @@
 }
 </script>
 <script src="script.js" defer></script>
-<!-- Google Tag Manager: counts visits to this website with Google Analytics.
-     The page works without it, and the app has nothing of the kind. -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-WB4VZ547');</script>
+<!-- Google Analytics, which counts visits to this website: Google's own tag
+     for it, set up in count.js. Not Tag Manager, whose container can be
+     given scripts to run here from a Google account (docs/gaps.md). The page
+     works without it, and the app has nothing of the kind. -->
+<script src="count.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9V03079J6Y"></script>
 </head>
 <body>
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WB4VZ547" title="Google Tag Manager" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
@@ -373,7 +376,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <p class="small">It downloads the same zip, checks it and puts the app in /Applications. macOS doesn't hold back what <code>curl</code> downloads, which also means it checks nothing: you're trusting this repository. The <a href="https://github.com/Aguantadero-Labs/manija/blob/main/scripts/install.sh">script</a> is short. Run it again to update.</p>
         </div>
         <div class="code how">
-          <pre tabindex="0" data-copy="the install command"><code>curl -fsSL https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/scripts/install.sh | sh</code></pre>
+          <pre tabindex="0" data-copy="the install command"><code>curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/Aguantadero-Labs/manija/main/scripts/install.sh | sh</code></pre>
         </div>
       </li>
       <li>
